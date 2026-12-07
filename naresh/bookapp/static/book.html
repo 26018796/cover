@@ -1,0 +1,83 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Cover</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #f0f0f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Georgia', serif;
+    }
+
+    .book-cover {
+      width: 350px;
+      height: 500px;
+      background: linear-gradient(to bottom right, #3a6186, #89253e);
+      color: yellow;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-radius: 10px;
+      text-align: center;
+      position: relative;
+    }
+
+    .book-title {
+      font-size: 2em;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .book-subtitle {
+      font-size: 1.2em;
+      font-style: italic;
+      margin-bottom: 40px;
+    }
+
+    .author {
+      font-size: 1em;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .footer {
+      font-size: 0.8em;
+      opacity: 0.8;
+    }
+
+    .author-photo {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid yellow;
+      object-fit: cover;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<div class="book-cover">
+  <div>
+    <div class="book-title">WEB DEVELOPMENT</div>
+    <div class="book-subtitle">The Whole Syllabus</div>
+  </div>
+  <div>
+    <div class="author">by R.R.Naresh </div>
+    <div class="footer">Published 2026</div>
+  </div>
+  <img src="/static/naresh.jpg" alt="naresh" style="width: 150px; height: auto;" />
+</div>
+
+</body>
+</html>
